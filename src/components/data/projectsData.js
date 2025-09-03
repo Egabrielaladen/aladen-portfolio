@@ -5,7 +5,7 @@ export const projects = [
     technologies: ["Firebase", "Java", "Kotlin", "TensorFlow Lite"],
     githubUrl: "https://github.com/Egabrielaladen/HerbaScan?tab=readme-ov-file",
     liveUrl: "/video-demos", 
-    image: "/img/herbascan.png"
+    image: "/src/assets/herbascan.png"
   },
   {
     title: "UPHSD Office of the Alumni Affairs Website",
@@ -13,7 +13,7 @@ export const projects = [
     technologies: ["PHP", "CSS", "HTML", "JavaScript", "MySQL", "PHPMyAdmin"],
     githubUrl: "#",
     liveUrl: "https://perpetualdalta.edu.ph/alumni/",
-    image: "/img/alumniWeb.png"
+    image: "/src/assets/alumniWeb.png"
   },
   {
     title: "E-li",
@@ -21,7 +21,7 @@ export const projects = [
     technologies: ["JavaScript", "HTML", "CSS"],
     githubUrl: "#",
     liveUrl: "#",
-    image: "/img/E-lie.gif"
+    image: "/src/assets/E-lie.gif"
   },
   {
     title: "Plantify",
@@ -29,7 +29,7 @@ export const projects = [
     technologies: ["Figma"],
     githubUrl: "#",
     liveUrl: "https://www.figma.com/design/tw8bM8sgsBjB2EX329fTck/Plantify?node-id=0-1&p=f&t=Sp5lCeNwgiorNVWT-0",
-    image: "/img/Plantify.jpg",
+    image: "/src/assets/Plantify.jpg",
     imageSize: "large"
   }
 ];

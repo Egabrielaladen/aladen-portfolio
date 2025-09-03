@@ -4,7 +4,7 @@ export const videoDemos = [
     title: "HerbaScan - Plant Recognition Demo",
     description: "Complete walkthrough of the AI-powered medicinal plant identification app",
     videoUrl: "", // Add your video URL here
-    thumbnail: "/img/upload.mp4", // Optional thumbnail
+    thumbnail: "/src/assets/upload.mp4", // Optional thumbnail
     duration: "3:45", // Optional duration
     features: [
       "Plant recognition using camera",
@@ -19,8 +19,8 @@ export const videoDemos = [
     id: "herbascan-preparation-guide",
     title: "HerbaScan - Herbal Preparation Guide",
     description: "Video guide showing how to prepare medicinal herbs identified by the app",
-    videoUrl: "/img/capture.mp4", // Add your video URL here
-    thumbnail: "/img/herbal-prep-thumb.png",
+    videoUrl: "/src/assets/capture.mp4", // Add your video URL here
+    thumbnail: "/src/assets/herbal-prep-thumb.png",
     duration: "2:30",
     features: [
       "Step-by-step preparation",

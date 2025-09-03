@@ -5,55 +5,55 @@ import { Code } from 'lucide-react';
 const programmingLanguages = [
   { 
     name: 'Android Studio', 
-    backgroundImage: '/img/androidStudio.png'
+    backgroundImage: '/src/assets/androidStudio.png'
   },
   { 
     name: 'C++', 
-    backgroundImage: '/img/c++.png'
+    backgroundImage: '/src/assets/c++.png'
   },
   { 
     name: 'CSS', 
-    backgroundImage: '/img/css.svg'
+    backgroundImage: '/src/assets/css.svg'
   },
   { 
     name: 'HTML', 
-    backgroundImage: '/img/html.png'
+    backgroundImage: '/src/assets/html.png'
   },
   { 
     name: 'Java', 
-    backgroundImage: '/img/java.png'
+    backgroundImage: '/src/assets/java.png'
   },
   { 
     name: 'JavaScript', 
-    backgroundImage: '/img/javaScript.webp'
+    backgroundImage: '/src/assets/javaScript.webp'
   },
   { 
     name: 'Kotlin', 
-    backgroundImage: '/img/kotlin.png'
+    backgroundImage: '/src/assets/kotlin.png'
   },
   { 
     name: 'MySQL', 
-    backgroundImage: '/img/mysql.png'
+    backgroundImage: '/src/assets/mysql.png'
   },
   { 
     name: 'PHP', 
-    backgroundImage: '/img/php.png'
+    backgroundImage: '/src/assets/php.png'
   },
   { 
     name: 'PHPMyAdmin', 
-    backgroundImage: '/img/phpmyadmin.png'
+    backgroundImage: '/src/assets/phpmyadmin.png'
   },
   { 
     name: 'ReactJS', 
-    backgroundImage: '/img/reactJS.png'
+    backgroundImage: '/src/assets/reactJS.png'
   },
   { 
     name: 'Tailwind CSS', 
-    backgroundImage: '/img/tailwind.png'
+    backgroundImage: '/src/assets/tailwind.png'
   },
   { 
     name: 'Figma', 
-    backgroundImage: '/img/figma.png'
+    backgroundImage: '/src/assets/figma.png'
   },
 ];
 

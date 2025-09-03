@@ -5,12 +5,12 @@ const VideoDemo = () => {
     {
       id: "upload-demo",
       title: "Upload Feature Demo",
-      videoUrl: "/img/upload.mp4"
+      videoUrl: "/src/assets/upload.mp4"
     },
     {
       id: "capture-demo", 
       title: "Camera Capture Demo",
-      videoUrl: "/img/capture1.mp4"
+      videoUrl: "/src/assets/capture1.mp4"
     }
   ];
 
